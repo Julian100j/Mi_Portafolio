@@ -5,7 +5,7 @@ import { profile } from '../data/profile';
 
 const links = [
   ['Inicio', 'inicio'], ['Sobre mí', 'sobre-mi'], ['Habilidades', 'habilidades'],
-  ['Proyectos', 'proyectos'], ['Trayectoria', 'trayectoria'], ['Certificados', 'certificados'], ['Contacto', 'contacto'],
+  ['Proyectos', 'proyectos'], ['Servicios', 'servicios'], ['Trayectoria', 'trayectoria'], ['Certificados', 'certificados'], ['Contacto', 'contacto'],
 ];
 
 export default function Navbar({ theme, onToggleTheme }) {

@@ -47,7 +47,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visib
 .nav { height: 72px; display: flex; align-items: center; justify-content: space-between; }
 .brand { font-weight: 800; letter-spacing: -.04em; font-size: 1.25rem; }
 .brand span { color: var(--cyan); }
-.nav-links { display: flex; gap: 1.65rem; align-items: center; }
+.nav-links { display: flex; gap: clamp(.85rem, 2vw, 1.65rem); align-items: center; }
 .nav-links a { color: var(--muted); font-size: .88rem; font-weight: 650; transition: color .2s; }
 .nav-links a:hover, .nav-links a.active { color: var(--text); }
 .nav-links a.active::after { content: ""; display: block; width: 100%; height: 2px; margin-top: .35rem; background: var(--cyan); }
@@ -103,6 +103,11 @@ h1 span { color: transparent; background: linear-gradient(120deg, var(--cyan), #
 .skill-card:hover { transform: translateY(-4px); border-color: color-mix(in srgb, var(--cyan) 45%, transparent); }
 .skill-head { display: flex; gap: .65rem; align-items: center; color: var(--cyan); }
 .skill-head h3 { margin: 0; color: var(--text); font-size: 1rem; }
+.service-card { height: 100%; padding: 1.5rem; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
+.service-card > svg { display: block; color: var(--cyan); }
+.service-card h3 { margin: 1rem 0 .55rem; font-size: 1.15rem; }
+.service-card p { margin: 0; color: var(--muted); line-height: 1.65; }
+.services-contact { margin-top: 1.5rem; }
 .skill-card ul { display: flex; flex-wrap: wrap; gap: .55rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
 .skill-card li, .tags li { padding: .38rem .6rem; border: 1px solid var(--line); border-radius: 8px; color: var(--muted); background: color-mix(in srgb, var(--surface-2) 65%, transparent); font-size: .78rem; }
 .interests-row { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }

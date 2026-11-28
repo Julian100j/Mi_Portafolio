@@ -32,7 +32,7 @@ export default function Contact() {
   return (
     <section className="section section-pad contact-section" id="contacto">
       <div className="container">
-        <SectionTitle number="07" eyebrow="Contacto" title="¿Construimos algo que importe?" description="Estoy abierto a conversar sobre prácticas, proyectos, colaboraciones y oportunidades de aprendizaje." />
+        <SectionTitle number="07" eyebrow="Contacto" title="¿Construimos algo que importe?" description="Cuéntame qué necesitas para tu página web, sistema o proyecto de datos. También estoy abierto a conversar sobre prácticas y colaboraciones." />
         <div className="contact-grid">
           <Reveal className="contact-details">
             <h3>Encuéntrame aquí</h3>
