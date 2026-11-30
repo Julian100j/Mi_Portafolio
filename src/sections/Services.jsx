@@ -6,6 +6,8 @@ import {
   Cloud,
   FileSpreadsheet,
   LayoutTemplate,
+  PanelsTopLeft,
+  Share2,
   Sparkles,
   UserRound,
 } from 'lucide-react';
@@ -30,7 +32,7 @@ const services = [
   },
   {
     icon: ClipboardList,
-    title: 'Sistemas web para pequeños negocios',
+    title: 'Sistemas web para negocios',
     description: 'Organiza tareas como registrar asistencia, gestionar personas y consultar reportes desde una aplicación web.',
   },
   {
@@ -41,11 +43,21 @@ const services = [
   {
     icon: Cloud,
     title: 'Publicación y mantenimiento web',
-    description: 'Publica tu sitio, conecta tu dominio y solicita ajustes puntuales de contenido, diseño o funcionamiento.',
+    description: 'Publica tu sitio, conecta tu dominio y resuelve problemas de visualización o funcionamiento.',
+  },
+  {
+    icon: Share2,
+    title: 'Gestión de redes sociales',
+    description: 'Organiza un calendario de contenido, programa publicaciones y mantén actualizados los perfiles de tu negocio.',
+  },
+  {
+    icon: PanelsTopLeft,
+    title: 'Administración de sitios web y plataformas digitales',
+    description: 'Actualiza páginas, catálogos y formularios. Organiza el contenido y revisa que la información y los enlaces estén al día.',
   },
   {
     icon: FileSpreadsheet,
-    title: 'Automatizaciones sencillas con Excel y Python',
+    title: 'Automatizaciones con Excel y Python',
     description: 'Ahorra tiempo en tareas repetitivas como ordenar datos, consolidar archivos o preparar reportes básicos.',
   },
   {
@@ -59,7 +71,7 @@ export default function Services() {
   return (
     <section className="section section-pad" id="servicios" aria-labelledby="servicios-titulo">
       <div className="container">
-        <SectionTitle headingId="servicios-titulo" eyebrow="Servicios" title="Desarrollo web y análisis de datos" description="Diseño y desarrollo páginas web para personas y empresas. También creo sistemas, reportes y automatizaciones sencillas para el día a día de tu negocio." />
+        <SectionTitle number="04" headingId="servicios-titulo" eyebrow="Servicios" title="Desarrollo web, gestión digital y análisis de datos" description="Diseño sitios web, gestiono canales digitales y creo sistemas, reportes y automatizaciones para personas y empresas." />
         <div className="skills-grid">
           {services.map(({ icon: Icon, title, description }, index) => (
             <Reveal key={title} delay={(index % 3) * .06}>

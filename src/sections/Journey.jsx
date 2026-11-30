@@ -13,7 +13,7 @@ export default function Journey() {
   return (
     <section className="section section-pad alt-section" id="trayectoria">
       <div className="container">
-        <SectionTitle number="05" eyebrow="Trayectoria" title="Aprender, aplicar, documentar, mejorar." />
+        <SectionTitle number="06" eyebrow="Trayectoria" title="Aprender, aplicar, documentar, mejorar." />
         <div className="journey-grid">
           <Reveal><h3 className="column-title"><GraduationCap size={22} /> Formación</h3><Timeline items={education} type="education" /></Reveal>
           <Reveal delay={.1}><h3 className="column-title"><BriefcaseBusiness size={22} /> Experiencia</h3><Timeline items={experience} type="experience" /></Reveal>

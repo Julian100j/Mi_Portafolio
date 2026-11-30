@@ -1,10 +1,12 @@
 import { useState } from 'react';
-import { Github, Linkedin, Mail, MapPin, Send } from 'lucide-react';
+import { Github, Linkedin, Mail, MapPin, MessageCircle, Send } from 'lucide-react';
 import Reveal from '../components/Reveal';
 import SectionTitle from '../components/SectionTitle';
 import { profile } from '../data/profile';
+import { whatsappUrl } from '../data/socialLinks';
 
 const initialForm = { name: '', email: '', subject: '', message: '' };
+
 function validate(values) {
   const errors = {};
   if (values.name.trim().length < 2) errors.name = 'Escribe al menos 2 caracteres.';
@@ -32,10 +34,11 @@ export default function Contact() {
   return (
     <section className="section section-pad contact-section" id="contacto">
       <div className="container">
-        <SectionTitle number="07" eyebrow="Contacto" title="¿Construimos algo que importe?" description="Cuéntame qué necesitas para tu página web, sistema o proyecto de datos. También estoy abierto a conversar sobre prácticas y colaboraciones." />
+        <SectionTitle number="08" eyebrow="Contacto" title="¿Construimos algo que importe?" description="Cuéntame qué necesitas para tu página web, sistema o proyecto de datos. También estoy abierto a conversar sobre prácticas y colaboraciones." />
         <div className="contact-grid">
           <Reveal className="contact-details">
             <h3>Encuéntrame aquí</h3>
+            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer"><MessageCircle size={19} aria-hidden="true" /><span><small>WhatsApp</small>Escríbeme por WhatsApp</span></a>
             <a href={`mailto:${profile.email}`}><Mail size={19} /><span><small>Correo</small>{profile.email}</span></a>
             <a href={`https://github.com/${profile.githubUsername}`} target="_blank" rel="noreferrer"><Github size={19} /><span><small>GitHub</small>@{profile.githubUsername}</span></a>
             <a href={`https://linkedin.com/in/${profile.linkedinUsername}`} target="_blank" rel="noreferrer"><Linkedin size={19} /><span><small>LinkedIn</small>/{profile.linkedinUsername}</span></a>

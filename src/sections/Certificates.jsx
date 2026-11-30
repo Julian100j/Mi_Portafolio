@@ -7,7 +7,7 @@ export default function Certificates() {
   return (
     <section className="section section-pad" id="certificados">
       <div className="container">
-        <SectionTitle number="06" eyebrow="Aprendizaje continuo" title="Certificaciones y formación complementaria." description="Consulta los certificados en PDF o verifica las credenciales disponibles." />
+        <SectionTitle number="07" eyebrow="Aprendizaje continuo" title="Certificaciones y formación complementaria." description="Consulta los certificados en PDF o verifica las credenciales disponibles." />
         <div className="certificates-grid">{certificates.map((certificate, index) => <Reveal key={certificate.title} className="certificate-card" delay={(index % 4) * .04}>
           {certificate.image ? <div className="certificate-mark certificate-image"><img src={certificate.image} alt={`Certificado: ${certificate.title}`} loading="lazy" /></div> : <div className="certificate-mark"><Award size={28} /><strong>{certificate.code}</strong></div>}
           <span className="certificate-area">{certificate.area}</span><h3>{certificate.title}</h3><p>{certificate.issuer} · {certificate.date}</p>

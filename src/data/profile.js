@@ -5,6 +5,7 @@ export const profile = {
   initials: 'JACE',
   role: 'Estudiante de Ingeniería de Sistemas',
   email: 'julianceballoseraso@gmail.com',
+  whatsappNumber: '573239521111',
   location: 'Pasto, Colombia',
   githubUsername: 'Julian100j',
   linkedinUsername: 'julian-andres-ceballos-eraso',
